@@ -1,0 +1,43 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>渐变网页背景</title>
+<style type="text/css">
+body {
+    /*让渐变背景填满整个页面*/ 
+    padding: 15em;
+    margin: 0;
+    background: -webkit-linear-gradient(#FF6666, #ffffff);
+background: -o-linear-gradient(#FF6666, #ffffff); 			
+    background: -moz-linear-gradient(#FF6666, #ffffff); 		
+    background: linear-gradient(#FF6666, #ffffff); 				
+    filter: progid:DXImageTransform.Microsoft.Gradient(gradientType=0, startColorStr=#FF6666, endColorStr=#ffffff);
+}	
+
+/* 定义标题样式 */
+h1 {
+    color: white;
+    font-size: 18px;
+    height: 45px;
+    padding-left: 3em;
+    linear-gradient(180deg, #fff, #333);
+    border-bottom: solid 2px red;
+    background: url(images/p7.png) no-repeat left center;
+}
+p { text-indent: 2em; }	
+
+	
+</style>	
+	
+	
+</head>
+
+<body>
+<div  class="box">
+    <h1>CSS3文本模块概述</h1>
+    <p>CSS3版本规范从起草到定型经历了漫长的演化过程，前后制订了3个主要版本的工作草案。最新版本的文本模型，与2003年版本相比进行了较大的改动。为了方便参考和学习，下面简单介绍CSS3新增的文本属性...</p>
+    <p class="right">更多<a href="http://www.w3.org/TR/css3-text">参考内容</a></p>
+</div>	
+</body>
+</html>
